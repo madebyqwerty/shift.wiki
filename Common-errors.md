@@ -6,5 +6,5 @@ This happens when the database schema isn't up to date or empty, to fix it run `
 
 Verify that the postgres database is up and running. If not you can start it using `docker compose up`
 
-> ![NOTE]
+**NOTE:**
 > This will start all services, so turn off the ones you are using locally

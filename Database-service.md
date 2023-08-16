@@ -1,8 +1,9 @@
+# Tasks
 ## `start`
-Starts the API server on localhost:5001
+Starts the API server on localhost:5000
 
 ## `dev`
-Starts the development server on localhost:5001
+Starts the development server on localhost:5000
 
 ## `install`
 caches all the dependencies inside the project

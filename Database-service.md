@@ -1,3 +1,12 @@
+# Goal
+This service is responsible for interacting with the database
+
+# Info
+**Language:** Typescript/deno
+**Port:** 5000
+**Folder:** services/database
+
+***
 # Tasks
 ## `start`
 Starts the API server on localhost:5000

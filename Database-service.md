@@ -2,9 +2,9 @@
 This service is responsible for interacting with the database
 
 # Info
-**Language:** Typescript/deno
-**Port:** 5000
-**Folder:** services/database
+- **Language:** Typescript/deno
+- **Port:** 5000
+- **Folder:** services/database
 
 ***
 # Tasks

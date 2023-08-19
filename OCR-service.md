@@ -8,7 +8,11 @@ This service is responsible for scanning the image and obtaining student absence
 - **Folder:** services/ocr
 ***
 
-# Tasks
+# Skenování (rabbitmq)
+
+***
+
+# Moon commands
 ## `start`
 Starts the API server on localhost:5001
 ## `install`

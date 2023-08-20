@@ -33,3 +33,41 @@ export const names = [
 // All the names
 ]
 ```
+
+# How to use logging
+
+This service uses [optic](https://deno.land/x/optic@1.3.9) for it's logging needs.
+
+To log you must first decide whic level described in the documentation of optic you want to use. Then you can use the `Meta` enum from `logger.ts` to add optional metadata, with the information of which part the log comes from.
+
+You can find a nice example of logging in the `rabbitmq.ts` file.
+
+```typescript
+  async consumeFromQueue() {
+    log.debug("Started onsuming from user_queue", Meta.rabbit);
+    await this.channel.consume({ queue: this.queue.queue }, async () => {
+      log.debug("Received request for all users", "rabbitMQ");
+      const userQueue = await this.client.createQueue(
+        this.channel,
+        "user_queue"
+      );
+
+      log.debug("Fetching all users from database", Meta.db);
+      const users = await getAllUsers();
+
+      log.debug("Sending all users back to user_queue", Meta.rabbit);
+      this.channel.publish(
+        { routingKey: userQueue.queue },
+        { contentType: "application/json" },
+        new TextEncoder().encode(JSON.stringify(users))
+      );
+    });
+  }
+```
+
+
+
+
+
+
+

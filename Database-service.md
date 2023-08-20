@@ -25,3 +25,11 @@ will start the swagger ui
 
 ## `database`
 - `database/push` - pushes the new schema changes to the database
+
+## `seed`
+Adds user info into the database, for this to work you need to create `names.ts` file inside `src/utils` and export a list of names.
+```ts
+export const names = [
+// All the names
+]
+```

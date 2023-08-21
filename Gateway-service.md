@@ -13,3 +13,6 @@ Starts the development server using [air](https://github.com/cosmtrek/air)
 
 ## `start`
 Starts the app on 5003
+
+## `generate`
+Generates OpenAPI client

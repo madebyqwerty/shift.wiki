@@ -8,9 +8,9 @@ This service is responsible for scanning the image and obtaining student absence
 - **Folder:** services/ocr
 ***
 
-# Skenování (rabbitmq)
-
-***
+# Docker
+- `sudo docker build . -t ocr-service`
+- `sudo docker run ocr-service`
 
 # Moon commands
 ## `start`

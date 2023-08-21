@@ -6,6 +6,11 @@ This service is responsible for routing requests from frontend to other services
 - **Port:** 5003
 - **Folder:** `services/gateway`
 
+# Useful enpoints
+- `/docs` - SwaggerUI for openapi documentation
+- `/status` - reports information about the server it's running on
+
+
 # Tasks
 
 ## `dev` 

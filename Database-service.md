@@ -17,12 +17,6 @@ Starts the development server on localhost:5000
 ## `install`
 caches all the dependencies inside the project
 
-## `generate`
-Generates openapi client inside `packages/database-service-client`
-
-## `serve-api`
-will start the swagger ui 
-
 ## `database`
 - `database/push` - pushes the new schema changes to the database
 

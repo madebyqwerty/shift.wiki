@@ -6,6 +6,8 @@ This service is responsible for interacting with the database
 - **Port:** 5000
 - **Folder:** services/database
 
+You need to have `prisma-kysely` installed as a global dependency. You can install it like this `npm i -g prisma-kysely`
+
 ***
 # Tasks
 ## `start`
@@ -19,6 +21,7 @@ caches all the dependencies inside the project
 
 ## `database`
 - `database/push` - pushes the new schema changes to the database
+- `database/generate` - Generates new kysely types using the `prisma-kysely` generator. See info on how to setup.
 
 ## `seed`
 Adds user info into the database, for this to work you need to create `names.ts` file inside `src/utils` and export a list of names.

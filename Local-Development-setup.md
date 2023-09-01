@@ -3,7 +3,7 @@
 ## Requirements:
 - [moonrepo](https://moonrepo.dev)
 - [Docker compose](https://docker.com)
-- Locally install languages for the service you want to develop (refer to the service documentation page to see which you need)
+- Locally installed languages for the service you want to develop (refer to the service documentation page to see which you need)
 
 ## Run docker
 

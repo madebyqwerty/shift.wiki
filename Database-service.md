@@ -19,9 +19,9 @@ Starts the development server on localhost:5000
 ## `install`
 caches all the dependencies inside the project
 
-## `database`
-- `database/push` - pushes the new schema changes to the database
-- `database/generate` - Generates new kysely types using the `prisma-kysely` generator. See info on how to setup.
+## `prisma`
+- `prisma/push` - pushes the new schema changes to the database
+- `prisma/generate` - Generates new kysely types using the `prisma-kysely` generator. See info on how to setup.
 
 ## `seed`
 Adds user info into the database, for this to work you need to create `names.ts` file inside `src/utils` and export a list of names.

@@ -50,7 +50,7 @@ moon run database:prisma/push
 ```bash
 moon run database:seed
 ``` 
-
+You need to run this commands with the docker containers open
 
 ### 6. Develop your own service
 
